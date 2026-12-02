@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Hyelim Choi</title>
+    <meta name="author" content="Hyelim Choi">
+    <meta name="description" content="Hyelim Choi — PhD candidate at Seoul National University working on robotic perception and state estimation.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Hyelim Choi">
+    <meta property="og:description" content="PhD candidate at Seoul National University working on robotic perception and state estimation.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://helmchoi.github.io/">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Hyelim Choi</h1>
+          <p>
+            I'm a PhD candidate in the Department of Mechanical Engineering at Seoul National University, advised by Prof. Dongjun Lee in the <a href="https://www.inrol.snu.ac.kr/">Interactive &amp; Networked Robotics Laboratory</a>.
+            My research focuses on robotic perception and state estimation.
+          </p>
+          <p>
+            Before my PhD, I received my B.S. in Mechanical and Aerospace Engineering from Seoul National University.
+          </p>
+          <p class="bio-links">
+            <a href="mailto:helmchoi@snu.ac.kr">Email</a> &nbsp;/&nbsp;
+            <a href="https://scholar.google.com/citations?user=mnYEJIUAAAAJ">Scholar</a> &nbsp;/&nbsp;
+            <a href="https://www.linkedin.com/in/hyelim-choi-7ba2a8240/">LinkedIn</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <a href="images/profile.png"><img src="images/profile.png" alt="Hyelim Choi" width="405" height="405"></a>
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>* denotes equal contribution.</p>
+      </section>
+
+      <section class="papers">
+      <!-- Highlighted paper with a hover video: put a still image and a short mp4 in images/. -->
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/paper1.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/paper_placeholder.svg" alt="Paper Title One" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="#" class="papertitle">Paper Title One</a>
+          <div class="paper-authors"><strong>Hyelim Choi</strong>, <a href="#">Coauthor Name</a>, <a href="#">Advisor Name</a></div>
+          <div class="paper-venue"><em>CoRL</em>, 2026</div>
+          <div class="paper-links"><a href="#">project page</a> / <a href="#">arXiv</a> / <a href="#">code</a> / <a href="#">video</a></div>
+          <p class="paper-desc">One or two sentences describing the key idea and result of this paper.</p>
+        </div>
+      </article>
+      <!-- Paper with a before/after image swap on hover. -->
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <img src="images/paper_placeholder.svg" alt="" width="160" height="160">
+            </div>
+            <img src="images/paper_placeholder.svg" alt="Paper Title Two" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="#" class="papertitle">Paper Title Two</a>
+          <div class="paper-authors"><a href="#">Coauthor Name</a>, <strong>Hyelim Choi</strong>, <a href="#">Advisor Name</a></div>
+          <div class="paper-venue"><em>ICRA</em>, 2026</div>
+          <div class="paper-links"><a href="#">arXiv</a> / <a href="#">code</a></div>
+          <p class="paper-desc">One or two sentences describing the key idea and result of this paper.</p>
+        </div>
+      </article>
+      <!-- Paper with a static thumbnail only. -->
+      <article class="paper">
+        <div class="paper-media">
+          <img src="images/paper_placeholder.svg" alt="Paper Title Three" width="160" height="160">
+        </div>
+        <div class="paper-info">
+          <a href="#" class="papertitle">Paper Title Three</a>
+          <div class="paper-authors"><strong>Hyelim Choi</strong>, <a href="#">Coauthor Name</a></div>
+          <div class="paper-venue"><em>arXiv</em>, 2025</div>
+          <div class="paper-links"><a href="#">arXiv</a></div>
+          <p class="paper-desc">One or two sentences describing the key idea and result of this paper.</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Teaching</h2>
+        <ul>
+          <li>Teaching Assistant, Control Systems 1, Spring 2024</li>
+          <li>Teaching Assistant, Mechanical System Design (undergraduate thesis course), Spring &amp; Fall 2023</li>
+          <li>Teaching Assistant, Mechanical System Modeling and Control, Spring 2021</li>
+        </ul>
+      </section>
+
+      <section class="section-header">
+        <h2>Academic Service</h2>
+        <ul>
+          <li>Reviewer, IEEE International Conference on Robotics and Automation (ICRA): 2025, 2026</li>
+          <li>Reviewer, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS): 2022</li>
+          <li>Reviewer, IEEE Robotics and Automation Letters (RA-L): 2022, 2023, 2024, 2025, 2026</li>
+          <li>Reviewer, International Journal of Control, Automation, and Systems (IJCAS): 2022</li>
+        </ul>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Website template from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      document.querySelectorAll('.paper').forEach(function(card) {
+        var thumb = card.querySelector('.one');
+        if (!thumb) return;
+        var video = thumb.querySelector('.two video');
+        if (video && window.matchMedia('(hover: hover)').matches) {
+          card.addEventListener('mouseenter', function() { video.play().catch(function() {}); });
+          card.addEventListener('mouseleave', function() { video.pause(); });
+        }
+        var moved = false;
+        thumb.addEventListener('touchstart', function() { moved = false; }, {passive: true});
+        thumb.addEventListener('touchmove', function() { moved = true; }, {passive: true});
+        thumb.addEventListener('touchend', function() {
+          if (moved) return;
+          var active = !card.classList.contains('hover-active');
+          document.querySelectorAll('.paper.hover-active').forEach(function(other) {
+            other.classList.remove('hover-active');
+            var ov = other.querySelector('.two video');
+            if (ov) ov.pause();
+          });
+          if (active) {
+            card.classList.add('hover-active');
+            if (video) video.play().catch(function() {});
+          }
+        }, {passive: true});
+      });
+    </script>
+  </body>
+</html>

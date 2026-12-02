@@ -234,6 +234,14 @@ h2 {
   padding: 16px;
 }
 
+.section-header:has(+ .papers) {
+  padding-bottom: 4px;
+}
+
+.section-header p:last-child {
+  margin-bottom: 0;
+}
+
 .section-header ul {
   margin: 12px 0 0;
   padding-left: 20px;
@@ -250,14 +258,13 @@ h2 {
 .papers {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  margin-top: 10px;
+  gap: 4px;
 }
 
 .paper,
 .misc-row {
   display: grid;
-  grid-template-columns: 192px minmax(0, 1fr);
+  grid-template-columns: 232px minmax(0, 1fr);
   align-items: center;
 }
 
@@ -267,7 +274,7 @@ h2 {
 
 .paper-media,
 .misc-badge {
-  padding: 16px;
+  padding: 8px 16px;
 }
 
 .misc-badge {
